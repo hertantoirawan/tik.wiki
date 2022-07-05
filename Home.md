@@ -1,8 +1,6 @@
 Welcome to the Tik game wiki!
 
-Tik is a connect-the-dot game. 
-
-This game is created for [Rocket Academy Coding Bootcamp Project 3](https://bootcamp.rocketacademy.co/projects/project-3-full-stack-game).
+Tik is a connect-the-dot game. This game is created for [Rocket Academy Coding Bootcamp Project 3](https://bootcamp.rocketacademy.co/projects/project-3-full-stack-game).
 
 ## ToDo List
 - [ ] Make app works in mobile (use touch instead of mouse)
